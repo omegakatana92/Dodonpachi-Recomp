@@ -1,0 +1,26 @@
+{
+  "game_id": "ddonpach",
+  "title": "DoDonPachi",
+  "subtitle": "Native static recompilation",
+  "platform": "Arcade (Cave)",
+  "year": "1997",
+  "publisher": "Cave / Atlus",
+  "theme": "arcade_red",
+  "adapter": "ddonpach",
+  "about": "Cave's 1997 vertical shooter, running as a statically recompiled 68000 program with a rewritten Cave video and YMZ280B sound layer.",
+  "display": { "aspect_ratio": "3:4", "integer_scaling": false, "filter": "nearest", "orientation": "upright" },
+  "features": { "save_states": true, "rewind": false, "gadgets": true, "crt_shader": true, "two_players": true },
+  "controls": [
+    { "id": "up", "label": "Up" }, { "id": "down", "label": "Down" }, { "id": "left", "label": "Left" }, { "id": "right", "label": "Right" },
+    { "id": "btn1", "label": "Shot" }, { "id": "btn2", "label": "Bomb" }, { "id": "btn3", "label": "Button 3" },
+    { "id": "start", "label": "Start" }, { "id": "coin", "label": "Insert coin" }, { "id": "service", "label": "Service", "hidden": 1 }
+  ],
+  "rom": {
+    "archives": ["ddonpach.zip"],
+    "files": [
+      { "name": "b1.u27", "size": 524288 }, { "name": "b2.u26", "size": 524288 }, { "name": "eeprom-ddonpach.bin", "size": 128 },
+      { "name": "u50.bin", "size": 2097152 }, { "name": "u51.bin", "size": 2097152 }, { "name": "u52.bin", "size": 2097152 }, { "name": "u53.bin", "size": 2097152 },
+      { "name": "u6.bin", "size": 2097152 }, { "name": "u60.bin", "size": 2097152 }, { "name": "u61.bin", "size": 2097152 }, { "name": "u62.bin", "size": 2097152 }, { "name": "u7.bin", "size": 2097152 }
+    ]
+  }
+}

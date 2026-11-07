@@ -1,0 +1,18 @@
+{
+  "game_id": "demo_genesis",
+  "title": "Demo Runtime",
+  "subtitle": "Frontend test adapter",
+  "platform": "Sega Genesis",
+  "year": "2026",
+  "publisher": "Test",
+  "theme": "arcade_blue",
+  "adapter": "libdemo_adapter.so",
+  "about": "A tiny deterministic runtime used to verify that the frontend works with more than one game adapter.",
+  "display": { "aspect_ratio": "4:3", "integer_scaling": false, "filter": "nearest" },
+  "features": { "save_states": true, "rewind": false, "gadgets": true, "crt_shader": true },
+  "controls": [
+    { "id": "up", "label": "Up" }, { "id": "down", "label": "Down" }, { "id": "left", "label": "Left" }, { "id": "right", "label": "Right" },
+    { "id": "btn1", "label": "Action A" }, { "id": "btn2", "label": "Action B" }, { "id": "start", "label": "Start" }
+  ],
+  "rom": { "archives": ["demo.rom"], "files": [] }
+}

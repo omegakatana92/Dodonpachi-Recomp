@@ -1,0 +1,11 @@
+CFLAGS=-O2 -std=gnu11 -Wall -Wno-unused -Wno-misleading-indentation -Wno-unused-result $(shell sdl2-config --cflags)
+SRC=$(wildcard frontend/*.c) third_party/cJSON.c
+all: fe_test adapters/libdemo_adapter.so
+fe_test: $(SRC) fe_demo_main.c
+	gcc $(CFLAGS) -I. -o $@ $^ $(shell sdl2-config --libs) -lm -ldl -lpthread
+adapters/libdemo_adapter.so: adapters/demo_adapter.c
+	gcc -O2 -fPIC -shared -o $@ $< -lm
+
+DDP_SRC=adapters/ddp/ddp_adapter.c adapters/ddp/hw/bus.c adapters/ddp/hw/video.c adapters/ddp/hw/sound.c adapters/ddp/hw/rom.c adapters/ddp/fe_ddp_main.c
+fe_ddp: $(wildcard frontend/*.c) third_party/cJSON.c $(DDP_SRC) adapters/ddp/game.o
+	gcc -O2 -std=gnu11 -w -no-pie -I. -Iadapters/ddp $(shell sdl2-config --cflags) -o $@ $^ $(shell sdl2-config --libs) -lz -lm -ldl -lpthread

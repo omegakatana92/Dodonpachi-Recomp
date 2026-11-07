@@ -1,0 +1,8 @@
+{
+  "name": "arcade_green",
+  "label": "Arcade Green (sample custom theme)",
+  "bg0": "#04100a", "bg1": "#0a2a18", "panel": "#0e2016e6",
+  "accent": "#58ff8a", "accent2": "#ffd23f", "text": "#e6f7ea", "dim": "#86a894",
+  "good": "#58ff8a", "bad": "#ff6a5a",
+  "scan_speed": 0.5, "glow": 1.0, "pattern": 1
+}
